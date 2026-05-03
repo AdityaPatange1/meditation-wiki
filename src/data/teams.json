@@ -1,0 +1,38 @@
+[
+  {
+    "id": "samatha-circle",
+    "name": "Samatha Circle",
+    "focus": "Calm-first sitting, breath cadence, and gentle stabilization drills.",
+    "cadence": "Weekly sits + monthly daylong"
+  },
+  {
+    "id": "vipassana-guild",
+    "name": "Vipassanā Guild",
+    "focus": "Insight maps, vedanā fluency, and progressive noting frameworks.",
+    "cadence": "Twice-weekly practice + quarterly retreat"
+  },
+  {
+    "id": "zen-study-hall",
+    "name": "Zen Study Hall",
+    "focus": "Form-forward zazen, dokusan-style inquiry, and liturgy craft.",
+    "cadence": "Morning zendo + Sunday teishō"
+  },
+  {
+    "id": "metta-brigade",
+    "name": "Mettā Brigade",
+    "focus": "Heart practices, relational ethics, and community repair rituals.",
+    "cadence": "Biweekly circles + service outings"
+  },
+  {
+    "id": "walking-field",
+    "name": "Walking Field Collective",
+    "focus": "Kinhin architectures, somatic pacing, and outdoor silent walks.",
+    "cadence": "Weekend field labs"
+  },
+  {
+    "id": "secular-lab",
+    "name": "Secular Mindfulness Lab",
+    "focus": "Evidence-informed curricula, MBSR bridges, and workplace pilots.",
+    "cadence": "Monthly open house + cohort courses"
+  }
+]

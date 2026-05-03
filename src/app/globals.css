@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  @apply min-h-dvh bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-50;
+}
+
+::selection {
+  @apply bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900;
+}
+
+:focus-visible {
+  @apply outline outline-2 outline-offset-2 outline-zinc-900 dark:outline-zinc-100;
+}
+
+.skip-link {
+  @apply absolute left-4 top-4 z-[100] -translate-y-24 rounded-md bg-zinc-900 px-3 py-2 text-sm font-semibold text-white shadow-lg transition-transform focus:translate-y-0 dark:bg-zinc-100 dark:text-zinc-900;
+}

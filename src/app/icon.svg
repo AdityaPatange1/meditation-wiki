@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Meditation Wiki mark">
+  <rect width="64" height="64" rx="14" fill="#09090b"/>
+  <path
+    fill="#fafafa"
+    d="M32 12c-6 10-14 16-14 26a14 14 0 1 0 28 0c0-10-8-16-14-26Z"
+  />
+  <path
+    fill="none"
+    stroke="#fafafa"
+    stroke-width="3"
+    stroke-linecap="round"
+    d="M20 44c4-6 8-9 12-9s8 3 12 9"
+  />
+  <circle cx="32" cy="30" r="3" fill="#09090b"/>
+</svg>
